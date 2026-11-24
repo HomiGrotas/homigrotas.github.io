@@ -9,7 +9,7 @@ Offensive security research and technical deep dives, hosted on GitHub Pages.
 | `index.html` | Homepage (Jekyll) — terminal-style post index |
 | `_layouts/` | Jekyll layouts (`default`, `post`) |
 | `_includes/` | Navigation & footer partials |
-| `assets/` | CSS theme + matrix/typewriter JS |
+| `assets/` | CSS theme + typewriter JS |
 | `_research/web/` | Web application security writeups |
 | `_research/open_source/` | Open-source code review writeups |
 | `_learning/` | Build-along tutorials & exploit development labs |

@@ -52,14 +52,6 @@ a:hover { color: var(--green); text-shadow: 0 0 8px rgba(0,255,156,.45); }
    Background effects
    --------------------------------------------------------------------------- */
 
-#matrix {
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  opacity: .12;
-}
-
 .scanlines {
   position: fixed;
   inset: 0;
