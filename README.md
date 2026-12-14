@@ -1,6 +1,6 @@
 # HomiGrotas — Security Research Blog
 
-Offensive security research and technical deep dives, hosted on GitHub Pages.
+Security research and technical deep dives, hosted on GitHub Pages.
 
 ## Structure
 
